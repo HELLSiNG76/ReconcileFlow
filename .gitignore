@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & runtime
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage & test output
+coverage/
+.nyc_output/
+
+# Build / cache (if you add TS or tooling later)
+dist/
+build/
+.cache/
+.eslintcache
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Local uploads / exports (if applicable)
+uploads/
+tmp/
